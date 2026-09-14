@@ -1,6 +1,6 @@
 {
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.11";
     systems.url = "github:nix-systems/default";
   };
 
@@ -50,7 +50,7 @@
                   libxkbcommon
                   xorg.xkeyboardconfig
                   xorg.libXrender
-                  libxml2
+                  libxml2_13
                   libxslt
                   xorg.libXtst
                   zlib
