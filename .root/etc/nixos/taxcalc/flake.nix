@@ -50,6 +50,7 @@
                   libxkbcommon
                   xorg.xkeyboardconfig
                   xorg.libXrender
+                  libxml2
                   libxslt
                   xorg.libXtst
                   zlib
