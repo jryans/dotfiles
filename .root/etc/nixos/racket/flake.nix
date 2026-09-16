@@ -1,12 +1,14 @@
 {
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.11";
+    nixpkgsLocal.url = "git+file:///home/jryans/Projects/Nix/nixpkgs";
     systems.url = "github:nix-systems/default";
   };
 
   outputs =
     {
       nixpkgs,
+      nixpkgsLocal,
       systems,
       ...
     }:
@@ -19,16 +21,19 @@
             pkgs = import nixpkgs {
               inherit system;
             };
+            pkgsLocal = import nixpkgsLocal {
+              inherit system;
+            };
           }
         );
     in
     {
       devShells = forEachSystem (
-        { pkgs }:
+        { pkgs, pkgsLocal }:
         {
           default = pkgs.mkShell {
             packages = with pkgs; [
-              racket
+              pkgsLocal.racket
             ];
           };
         }
