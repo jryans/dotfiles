@@ -32,30 +32,55 @@
               multiPkgs =
                 pkgs: with pkgs; [
                   dbus
+                  libdrm
                   expat
                   fontconfig
                   freetype
                   libGL
                   glib
+                  libice
+                  libkrb5
                   nspr
                   nss
+                  pcre2
+                  libpng
+                  libsm
                   udev
                   xorg.libX11
                   xorg.libxcb
+                  libxcb-cursor
+                  libxcb-image
+                  libxcb-keysyms
+                  libxcb-render-util
+                  libxcb-wm
                   xorg.libXcomposite
-                  xorg.libXcursor
                   xorg.libXdamage
+                  xorg.libXext
                   xorg.libXfixes
                   xorg.libXi
                   libxkbcommon
-                  xorg.xkeyboardconfig
+                  libxkbfile
+                  xorg.libXrandr
                   xorg.libXrender
                   libxml2_13
                   libxslt
                   xorg.libXtst
                   zlib
+                  zstd
+
+                  # Unclear if still needed
+                  xorg.libXcursor
+                  xorg.xkeyboardconfig
+
+                  # Maybe also...?
+                  xorg.libXinerama
+                  libxshmfence
+
+                  # Diagnostic
+                  lldb
                 ];
-              runScript = "env QTWEBENGINE_DISABLE_SANDBOX=1 ~/Applications/TaxCalc/bin/TaxCalcHub";
+              runScript = "bash";
+              # runScript = "env QTWEBENGINE_DISABLE_SANDBOX=1 ~/Applications/TaxCalc/bin/TaxCalcHub";
             }).env;
         }
       );
