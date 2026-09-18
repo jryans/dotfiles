@@ -73,6 +73,8 @@
   services.desktopManager.gnome.enable = true;
   services.displayManager.gdm.enable = true;
 
+  services.flatpak.enable = true;
+
   services.fwupd.enable = true;
 
   services.gnome.core-developer-tools.enable = true;
