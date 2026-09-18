@@ -125,6 +125,9 @@ ${HOME}/Applications/
 Library/Application Support/Steam/SteamApps/
 Library/Application Support/Steam/Steam.AppBundle/
 
+# Exclude Bottles / Wine data
+.var/app/com.usebottles.bottles
+
 # Exclude AutoDesk apps
 Library/Application Support/Autodesk/webdeploy/
 
