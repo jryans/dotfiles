@@ -84,6 +84,11 @@
   "[python]": {
     "editor.tabSize": 4,
   },
+  "[zig]": {
+    "editor.tabSize": 4,
+    "editor.rulers": [ 100 ],
+    "editor.formatOnSave": false,
+  },
 
   "workbench.editor.enablePreview": false,
   "workbench.editor.revealIfOpen": true,
@@ -233,10 +238,8 @@
   "rust-analyzer.rustfmt.rangeFormatting.enable": true,
   "rust-analyzer.imports.granularity.group": "module",
 
-  "zig.checkForUpdate": false,
   "zig.path": "zig",
-  "zig.zls.path": "/Users/jryans/Library/Application Support/Code/User/globalStorage/ziglang.vscode-zig/zls_install/zls",
-  "zig.formattingProvider": "zls",
+  "zig.zls.path": "zls",
 
   "Lua.format.defaultConfig": {
     "indent_size": "2"
