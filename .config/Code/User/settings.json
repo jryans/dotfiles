@@ -12,6 +12,7 @@
   "vscode-json-editor.theme": "dark",
 
   "editor.tabSize": 2,
+  "editor.rulers": [ 80, 90 ],
   "editor.formatOnType": true,
   "editor.formatOnPaste": false,
   "editor.scrollBeyondLastLine": false,
@@ -35,7 +36,6 @@
   "diffEditor.hideUnchangedRegions.contextLineCount": 8,
   "diffEditor.maxComputationTime": 10000,
 
-  "editor.rulers": [ 80, 90 ],
   "[markdown]": {
     "editor.wordWrap": "wordWrapColumn",
     "editor.quickSuggestions": {
@@ -64,12 +64,12 @@
   },
   "[makefile]": {
     "editor.detectIndentation": false,
-    "editor.insertSpaces": false,
     "editor.tabSize": 2,
+    "editor.insertSpaces": false,
   },
   "[rust]": {
-    "editor.rulers": [ 99 ],
     "editor.tabSize": 4,
+    "editor.rulers": [ 99 ],
   },
   "[racket]": {
     "editor.rulers": [ 70, 102 ],
@@ -78,8 +78,8 @@
     "editor.rulers": [ 70, 102 ],
   },
   "[factor]": {
-    "editor.rulers": [ 64, 80 ],
     "editor.tabSize": 4,
+    "editor.rulers": [ 64, 80 ],
   },
   "[python]": {
     "editor.tabSize": 4,
