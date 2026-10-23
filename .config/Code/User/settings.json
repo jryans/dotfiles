@@ -36,6 +36,26 @@
   "diffEditor.hideUnchangedRegions.contextLineCount": 8,
   "diffEditor.maxComputationTime": 10000,
 
+  "workbench.editor.enablePreview": false,
+  "workbench.editor.revealIfOpen": true,
+
+  "extensions.ignoreRecommendations": true,
+  "workbench.startupEditor": "newUntitledFile",
+  "explorer.confirmDragAndDrop": false,
+  "search.smartCase": true,
+  "problems.decorations.enabled": false,
+  "window.restoreWindows": "all",
+  "workbench.list.defaultFindMode": "filter",
+  "workbench.editor.empty.hint": "hidden",
+  "debug.toolBarLocation": "docked",
+  "chat.disableAIFeatures": true,
+  "window.commandCenter": false,
+
+  "update.mode": "manual",
+  "update.showReleaseNotes": false,
+  "extensions.autoUpdate": false,
+  "task.autoDetect": "off",
+
   "[markdown]": {
     "editor.wordWrap": "wordWrapColumn",
     "editor.quickSuggestions": {
@@ -90,9 +110,6 @@
     "editor.formatOnSave": false,
   },
 
-  "workbench.editor.enablePreview": false,
-  "workbench.editor.revealIfOpen": true,
-
   "files.exclude": {
     "**/.git": true,
     "**/.svn": true,
@@ -133,11 +150,6 @@
     "trace": "plaintext",
     "*.rbs": "ruby"
   },
-
-  "update.mode": "manual",
-  "update.showReleaseNotes": false,
-  "extensions.autoUpdate": false,
-  "task.autoDetect": "off",
 
   "git.enabled": true,
   "git.countBadge": "off",
@@ -282,18 +294,6 @@
 
   "magicScheme.scheme-langserver.autoDownload": false,
   "magicScheme.scheme-langserver.serverPath": "/nix/store/75syzkf2db7f4rwjwrd2r4yi5yjqjjcq-akku-scheme-langserver-1.2.8/bin/scheme-langserver",
-
-  "extensions.ignoreRecommendations": true,
-  "workbench.startupEditor": "newUntitledFile",
-  "explorer.confirmDragAndDrop": false,
-  "search.smartCase": true,
-  "problems.decorations.enabled": false,
-  "window.restoreWindows": "all",
-  "workbench.list.defaultFindMode": "filter",
-  "workbench.editor.empty.hint": "hidden",
-  "debug.toolBarLocation": "docked",
-  "chat.disableAIFeatures": true,
-  "window.commandCenter": false,
 
   // Uppercase settings match VS Code, lowercase settings match iTerm2
   "workbench.colorCustomizations": {
