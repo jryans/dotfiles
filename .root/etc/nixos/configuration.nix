@@ -227,7 +227,7 @@
     perf
     pipe-rename
     poppler-utils
-    protonvpn-gui
+    proton-vpn
     psmisc
     rclone
     ptyxis
@@ -248,7 +248,7 @@
     wl-clipboard
     zeal
     zip
-    pkgsLocal.zotero
+    zotero
   ];
 
   environment.variables = {
@@ -260,10 +260,7 @@
     enableBashIntegration = false;
   };
 
-  programs.firefox = {
-    enable = true;
-    package = pkgsLocal.firefox;
-  };
+  programs.firefox.enable = true;
 
   programs.steam = {
     enable = true;
