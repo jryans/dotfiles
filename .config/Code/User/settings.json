@@ -38,6 +38,7 @@
 
   "workbench.editor.enablePreview": false,
   "workbench.editor.revealIfOpen": true,
+  "workbench.editor.useModal": "off",
 
   "extensions.ignoreRecommendations": true,
   "workbench.startupEditor": "newUntitledFile",
@@ -223,11 +224,9 @@
   ],
   "vim.useCtrlKeys": false,
 
-  "javascript.validate.enable": false,
-  "javascript.format.insertSpaceAfterFunctionKeywordForAnonymousFunctions": false,
-  "javascript.updateImportsOnFileMove.enabled": "always",
-  "typescript.disableAutomaticTypeAcquisition": true,
-  "typescript.updateImportsOnFileMove.enabled": "always",
+  "js/ts.updateImportsOnFileMove.enabled": "always",
+  "js/ts.format.insertSpaceAfterFunctionKeywordForAnonymousFunctions": false,
+  "js/ts.tsserver.automaticTypeAcquisition.enabled": false,
 
   "C_Cpp.dimInactiveRegions": false,
   "C_Cpp.clang_format_fallbackStyle": "LLVM",
