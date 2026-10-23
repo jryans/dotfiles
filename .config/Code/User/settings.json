@@ -317,6 +317,12 @@
     "terminal.ansiBrightWhite": "#FFFFFF",
     "terminal.ansiBrightYellow": "#f0cb91",
   },
+  "terminal.integrated.profiles.linux": {
+    "bash": {
+      "path": "/run/current-system/sw/bin/bash",
+      "icon": "terminal-bash"
+    },
+  },
   "terminal.integrated.tabs.enabled": false,
   "terminal.integrated.copyOnSelection": true,
   "terminal.integrated.minimumContrastRatio": 1,
