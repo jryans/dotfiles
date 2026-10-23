@@ -280,6 +280,9 @@
   "julia.juliaup.install.hint": false,
   "julia.useRevise": false,
 
+  "magicScheme.scheme-langserver.autoDownload": false,
+  "magicScheme.scheme-langserver.serverPath": "/nix/store/75syzkf2db7f4rwjwrd2r4yi5yjqjjcq-akku-scheme-langserver-1.2.8/bin/scheme-langserver",
+
   "extensions.ignoreRecommendations": true,
   "workbench.startupEditor": "newUntitledFile",
   "explorer.confirmDragAndDrop": false,
