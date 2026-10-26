@@ -171,7 +171,6 @@
     pkg:
     builtins.elem (lib.getName pkg) [
       "bcompare"
-      "binaryninja-free"
       "enpass"
       "steam"
       "steam-unwrapped"
