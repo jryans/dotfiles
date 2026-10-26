@@ -25,7 +25,11 @@
             config.allowUnfreePredicate =
               pkg:
               builtins.elem (nixpkgs.lib.getName pkg) [
+                "firefox-esr-140-bin-unwrapped" # Used by Zotero
               ];
+            config.permittedInsecurePackages = [
+              "firefox-esr-140-bin-unwrapped-140.17.0esr" # Used by Zotero
+            ];
           };
         };
         modules = [

@@ -39,11 +39,11 @@
     },
     "nixpkgsLocal": {
       "locked": {
-        "lastModified": 1785236700,
-        "narHash": "sha256-IG2my0Hwua7y8YCWrMp7aATH1MokO8F4Hglu+t4xxmI=",
+        "lastModified": 1793011792,
+        "narHash": "sha256-mOA+bYKSuRgaqINs9YdZNXi9nP+8NrZrBE8XMoGvb50=",
         "ref": "refs/heads/master",
-        "rev": "7294e2baedd62112c436817180c9bae4f016827a",
-        "revCount": 1043037,
+        "rev": "21d44475b40b19b4bd3d26492c38b8cd880d0ab9",
+        "revCount": 1102455,
         "type": "git",
         "url": "file:///home/jryans/Projects/Nix/nixpkgs"
       },
