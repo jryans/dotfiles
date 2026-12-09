@@ -202,6 +202,7 @@
     git-absorb
     git-filter-repo
     git-revise
+    gjs
     glib.dev
     gnome-extension-manager
     gnome-shell-extensions
