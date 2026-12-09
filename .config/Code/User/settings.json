@@ -228,6 +228,8 @@
   "js/ts.format.insertSpaceAfterFunctionKeywordForAnonymousFunctions": false,
   "js/ts.tsserver.automaticTypeAcquisition.enabled": false,
 
+  "css.format.spaceAroundSelectorSeparator": true,
+
   "C_Cpp.dimInactiveRegions": false,
   "C_Cpp.clang_format_fallbackStyle": "LLVM",
   "C_Cpp.workspaceParsingPriority": "low",
