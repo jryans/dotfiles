@@ -251,6 +251,17 @@
 
   "zig.path": "zig",
   "zig.zls.path": "zls",
+  "zig.debugTestArgs": [
+    "test",
+    "${path}",
+    "--test-filter",
+    "${filter}",
+    "--test-no-exec",
+    "-femit-bin=${binaryPath}",
+    "-fllvm"
+  ],
+
+  "lldb.library": "/nix/store/ny8ypaq365qqvp3cy0iaqyb7hvijc61y-lldb-21.1.7/lib/liblldb.so",
 
   "Lua.format.defaultConfig": {
     "indent_size": "2"
