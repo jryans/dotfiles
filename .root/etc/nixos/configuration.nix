@@ -207,6 +207,7 @@
     gnome-shell-extensions
     gnome-tweaks
     gnumeric
+    gtk4.dev
     hashcat
     htop
     hub
