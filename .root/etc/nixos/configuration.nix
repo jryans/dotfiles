@@ -196,6 +196,7 @@
     dmidecode
     enpass
     file
+    fontforge-gtk
     fzf # Used in shell init scripts (move to user config?)
     ghostscript
     git
